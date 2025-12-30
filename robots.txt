@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://todoweb-oj7n.onrender.com/sitemap.xml
